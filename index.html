@@ -137,8 +137,7 @@ footer {
 
     <p>
         I have a lil surprise for yuhhh
-        <br>
-        R yuh rdy?
+   
     </p>
 
     <button onclick="openSurprise()">
@@ -213,6 +212,11 @@ function createHearts() {
 
         heart.className = "heart";
         heart.innerHTML = "🌷";
+        heart.style.left = Math.random() * 100 + "vw";
+        heart.style.fontSize = (20 + Math.random() * 25) + "px";
+
+        heart.className = "heart";
+        heart.innerHTML = "🤍";
         heart.style.left = Math.random() * 100 + "vw";
         heart.style.fontSize = (20 + Math.random() * 25) + "px";
 
